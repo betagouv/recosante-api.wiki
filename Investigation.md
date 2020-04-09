@@ -6,4 +6,6 @@ La majorité des données environnementales sont accessibles, cependant elles ne
 
 ## Résultats de la phase d'investigation
 
-Présentation de la [phase d'investigation (https://github.com/betagouv/ecosante/files/4456906/Investigation.-.Ecosante.300119.pdf) de 9 semaines menée entre le 5 novembre 2019 au 30 janvier 2020.
+Présentation de la [phase d'investigation](https://github.com/betagouv/ecosante/files/4456906/Investigation.-.Ecosante.300119.pdf) de 9 semaines menée entre le 5 novembre 2019 au 30 janvier 2020.
+
+(demander à Ishan si on peut publier pad retour d'expérience)
