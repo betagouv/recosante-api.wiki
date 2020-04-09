@@ -1,1 +1,13 @@
-Journal de bord du développement du projet
+### 7 avril 2020
+Première réunion d'équipe au complet. Volonté de construire une vision partagée du projet et du/des produits. Sélection des outils (github, slack, pad.incubateur.net, google sheet, zoom).
+
+### 3 avril 2020
+Anne rejoint l'équipe au poste de chargée de produit et de déploiement. 
+
+### 27 mars 2020
+
+Mauranne rejoint l'équipe en tant qu'intrapreneuse et experte métier. Nécessité d'engager une autre personne sur un rôle de chef de produit/chargé de déploiement pour la soutenir. 
+
+### 30 janvier 2020 
+
+Présentation de la phase d'investigation au Comité d'Investissement. Pour télécharger la présentation. Validation du projet et financement de 200 000€ de la DGRP et de la DGS pour 6 mois. 
