@@ -20,19 +20,17 @@ En tant que citoyen je n'arrive pas à me protéger des impacts de la qualité d
 
 On travaille avec la puissance publique --> légitimité, confiance. 
 
-## Comment Ecosanté ? 
+### Comment Ecosanté ? 
 
-### Plateforme Ecosanté
+**Plateforme Ecosanté**
 
-**User stories**
-
+User stories: 
 - en tant que producteurs de données...
 - en tant que réutilisateurs de données...
 
-### Assistant écosanté
+**Assistant écosanté**
 
-**User stories**
-
+User stories :
 - en tant que personne sensible ou proche de personne sensible... (impact quotidien et long terme)
 - en tant que personne non sensible... (impact long terme et sensibilisation)
 
