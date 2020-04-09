@@ -1,4 +1,4 @@
-### Bienvenue !
+## Bienvenue !
 Ce wiki documente le développement du service public numérique Ecosanté par beta.gouv.fr
 
 ### Vous avez dit beta.gouv.fr ? 
