@@ -1,3 +1,9 @@
+### 9 avril 2020
+Entretien avec Ishan, retour sur la phase d'investigation.
+
+### 8 avril 2020
+Réflexion sur l'irritant --> "Pourquoi" et "Comment" Ecosanté ?
+
 ### 7 avril 2020
 Première réunion d'équipe au complet. Volonté de construire une vision partagée du projet et du/des produits. Sélection des outils (github, slack, pad.incubateur.net, google sheet, zoom).
 
