@@ -6,19 +6,19 @@
 
 ## Liste inspirante
 * allergiques aux pollens allergisants
-* coworkeuse des grandes villes
+* coworker des grandes villes
 * les personnes qui prennent le métro tous les jours
 * asthmatiques
 * femmes enceintes
 * enfants dont l’école est sensible
 * allergologue
 * qui peuvent télé-travailler
-* productrice de données
+* producteurs de données
 * néo-ruraux connectés
 * les personnes responsable d’employé·e·s
 * pompiers
-* directeur d’école
-* directeur de centre sportifs
+* directeurs d’école
+* directeurs de centre sportifs
 * personnes non sensibles
 * proches de personnes sensibles/vulnérables
 * les consommateurs d’eau du robinet
