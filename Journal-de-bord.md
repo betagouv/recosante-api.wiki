@@ -1,3 +1,6 @@
+### 10 avril 2020
+Réflexion sur les usagers et rétrospective d'équipe sur la semaine. 
+
 ### 9 avril 2020
 Entretien avec Ishan, retour sur la phase d'investigation.
 
