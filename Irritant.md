@@ -5,7 +5,7 @@
 
 **Irritant**
 
-En tant que citoyen je n'arrive pas à me protéger des impacts de la qualité de l'air sur ma santé.
+En tant que citoyen.ne je n'arrive pas à me protéger des impacts de la qualité de l'air sur ma santé.
 
 **Solutions**
 1. en tant que citoyen, je souhaite accéder à l'information
