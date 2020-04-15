@@ -1,5 +1,5 @@
 ### 14 avril 2020
-Planification du premier sprint : https://pad.incubateur.net/kcKAD9-FS_qX33HnuIw03Q
+Planification du premier [sprint]( https://pad.incubateur.net/kcKAD9-FS_qX33HnuIw03Q).
 
 ### 10 avril 2020
 Réflexion sur les usagers et rétrospective d'équipe sur la semaine. 
