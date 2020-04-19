@@ -1,12 +1,12 @@
 # Les outils
 
-Pour bien nous équiper, nous avons choisi de privilégier les outils utilisés par la communauté -betagouv- ou/et les produits -open-source- et -libres-.  
-Nous souhaitions également minimiser les outils pour ne pas nous encombrer et pour laisser le projet accessible aux personnes qui nous rejoignent.
+Pour nous équiper, nous choisissons de privilégier les outils utilisés par la communauté *betagouv* ou/et les produits *open-source* et *libres*.
 
+Nous souhaitons également minimiser les outils pour ne pas nous encombrer et pour laisser le projet accessible aux personnes qui vont nous rejoindre.
 
 ## Messagerie
 
-Pour les échanges avec l'équipe et avec la communauté -betagouv-, sans surprise nous utilisons [l'outil propriétaire -slack-](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) utilisé par la communauté.
+Pour les échanges avec l'équipe et avec la communauté *betagouv*, sans surprise nous utilisons [l'outil propriétaire -slack-](https://github.com/betagouv/beta.gouv.fr/wiki/Slack) adopté par la communauté.
 
 |     |     |
 | --- | --- |
@@ -14,7 +14,7 @@ Pour les échanges avec l'équipe et avec la communauté -betagouv-, sans surpri
 
 ## Visio-conférence
 
-Avec l'épisode -covid-19-, l'outil est passé de nécessaire à indispensable. On l'utilise pour les échanges d'équipe, pour faire nos entrevues avec les partenaires et les futurs utilisat·eur·rice·s
+Avec l'épisode *covid-19*, l'outil est passé de nécessaire à indispensable. On l'utilise pour les échanges d'équipe, pour faire nos entrevues avec les partenaires et les futurs utilisat·eur·rice·s
 
 Malgré l'offre importante, ça n'a pas été facile de choisir notre outil. Pour les produits Web, à plus de quatre participant·e·s ça "gèlent" parfois et ils peuvent fréquemment transformer les voix en logorrhée robotisée. En ce qui concerne les applications, elles sont souvent propriétaires et agressives sur la protection des données collectées.
 
@@ -74,6 +74,10 @@ Plusieurs raisons à ça :
 - [github](https://fr.wikipedia.org/wiki/GitHub) fait déjà partie de notre boite à outils, on ne rajoute rien.
 - on préserve une proximité entre les rôles de [PO/PM, intrapreneu·r·se](https://invidio.us/watch?v=vkYEqz_MA5Y) et le développement de code en partageant le même outil
 - c'est peut-être un choix plus trivial et plus simple d'utilisation que les homologues (ex. Jira)
+
+## Gestion du code
+
+Nous utilisons le [github de betagouv](https://github.com/betagouv)
 
 ## Budget
 
