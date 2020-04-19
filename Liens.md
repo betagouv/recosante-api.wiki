@@ -1,0 +1,79 @@
+# liens
+
+## Qualité de l'air
+
+### Europe et dans le monde
+
+|     |     |
+| --- | --- |
+| programme européen de surveillance de la Terre | https://atmosphere.copernicus.eu |
+| appli air matters | https://apps.apple.com/fr/app/air-matters/id477700080 |
+| carte d'une université allemande réutilisateur RNSA | https://www.pollenwarndienst.at/aktuelle-belastung/belastungslandkarte.html |
+
+### Gouvernement
+
+|     |     |
+| --- | --- |
+| prévention des risques majeurs | https://www.gouvernement.fr/risques/pollution-de-l-air |
+| recommandation MSS | https://solidarites-sante.gouv.fr/sante-et-environnement/air-exterieur/qualite-de-l-air-exterieur-10984/article/recommandations-en-cas-d-episode-de-pollution |
+| Questions-réponses :pdf:  | http://social-sante.gouv.fr/IMG/pdf/qr_air_et_sante_20092016.pdf |
+| services régionaux et départementaux du MTES | https://www.ecologique-solidaire.gouv.fr/services-deconcentres-du-ministere |
+| vignette Crit'air | https://www.certificat-air.gouv.fr/ |
+
+|     |     |
+| --- | --- |
+| Qualité de l'air intérieur Grand-Est | https://www.grand-est.ars.sante.fr/qualite-de-lair-interieur-7 |
+| Qualité de l'air intérieur Pays de Loire | https://www.pays-de-la-loire.ars.sante.fr/qualite-de-lair-interieur-missions-de-lars |
+
+### Associations
+
+|     |     |
+| --- | --- |
+| Fédération des AASQA | https://atmo-france.org |
+| Liste des AASQA | https://atmo-france.org/la-carte-des-aasqa/ |
+| Asso chargée par le MTES de surveiller la qualité de l'air | https://www.airparif.asso.fr |
+| appli itier'AIR airparif | https://www.airparif.asso.fr/actualite/detail/id/175 |
+
+### Autres acteurs
+
+|     |     |
+| --- | --- |
+| startup : rendre l'air plus transparent | https://plumelabs.com/fr/ |
+| Carte plumelabs | https://air.plumelabs.com/fr/ |
+| Météo France et qualité de l'air | http://www.meteofrance.fr/actualites/71259188-meteo-france-et-la-qualite-de-l-air |
+
+### Ademe
+
+|     |     |
+| --- | --- |
+|Guide grand public | https://www.ademe.fr/pollution-lair-10-questions|
+| Page "expertise" | https://www.ademe.fr/expertises/air-bruit/chiffres-cles-observations/air-exterieur |
+| En lien avec l'agriculture | https://www.ademe.fr/expertises/produire-autrement/production-agricole/chiffres-cles-observations/qualite-lair |
+| micro-capteurs et changement de comportement | https://www.ademe.fr/liens-entre-donnees-individuelles-changement-comportement-mise-oeuvre-pratiques-favorables-a-qualite-lair |
+| appel à projet | https://www.ademe.fr/content/donnees-individuelles-qualite-lair-changement-comportements |
+| micro-capteur ? | https://www.ademe.fr/particuliers-eco-citoyens/pollution-lair/micro-capteurs-pollution-lair-utiles-non |
+| L'urban lab de Paris, Airparif | https://www.ademe.fr/ameliorer-qualite-lair |
+| recos sur l'air intérieur | https://www.ademe.fr/particuliers-eco-citoyens/habitation/bien-gerer-habitat/lair-interieur-logement |
+
+### Données
+
+|     |     |
+| --- | --- |
+| simulateur etatlab | https://prevair-demo.now.sh |
+| data-gouv | https://www.data.gouv.fr/fr/search/?q=qualit%C3%A9+de+l%27air |
+
+## Pollens
+
+|     |     |
+| --- | --- |
+| RNSA contenu de l'air en pollens et en moisissures| https://www.pollens.fr |
+| MSS conseils | https://solidarites-sante.gouv.fr/sante-et-environnement/air-exterieur/pollens-et-allergies/article/allergies-aux-pollens-les-gestes-a-adopter |
+
+## Betagouv
+
+### PO/PM
+
+|     |     |
+| --- | --- |
+| PO, PM à beta | https://docs.google.com/presentation/d/1-UNCzOSd3J2r6QiuZCB_WK-Y1iXDFB8VZh4QV2q6kiw/ |
+| rôle de PO | https://www.youtube.com/watch?v=502ILHjX9EE |
