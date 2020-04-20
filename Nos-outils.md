@@ -75,6 +75,10 @@ Plusieurs raisons à ça :
 - on préserve une proximité entre les rôles de [PO/PM, intrapreneu·r·se](https://invidio.us/watch?v=vkYEqz_MA5Y) et le développement de code en partageant le même outil
 - c'est peut-être un choix plus trivial et plus simple d'utilisation que les homologues (ex. Jira)
 
+|     |     |
+| --- | --- |
+| [les backlogs](https://github.com/betagouv/ecosante/projects/) | [pour l'équipe](https://github.com/betagouv/ecosante/projects/1?fullscreen=true) |
+
 ## Gestion du code
 
 Nous utilisons le [github de betagouv](https://github.com/betagouv)
