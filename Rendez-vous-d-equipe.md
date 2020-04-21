@@ -1,5 +1,15 @@
 # Les rendez-vous d'équipe
 
+## Les prochaines invitations
+
+Prochaines invitations :
+- [quotidienne](#la-quotidienne) - demain 9h30 - 15'  
+- [affinage](#laffinage) - mercredi 22/04 - 10h - 1h30
+- [démo et revue](#la-démo-et-revue) - vendredi 24 - 14h 
+- [retrospective](#la-rétrospective) - vendredi 24 - 15h
+
+## Pourquoi ?
+
 Pour s'accorder l'équipe a mis en place des invitations régulières.  
   
 Rien d'obligatoire, ce sont des propositions pour favoriser les intéractions et apprendre à s'accorder ensemble. Ça commence à l'heure proposée, chacun·e est libre de venir et d'en repartir quand bon lui semble. 
