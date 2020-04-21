@@ -1,3 +1,6 @@
+### 17 avril 2020 et 21 avril 2020
+Préparation et déroulement des premiers entretiens utilisateurs.
+
 ### 14 avril 2020
 Planification du premier [sprint]( https://pad.incubateur.net/kcKAD9-FS_qX33HnuIw03Q).
 
