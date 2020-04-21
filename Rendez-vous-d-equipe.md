@@ -23,7 +23,7 @@ Dans sa version "formelle", chaque personne partage :
 
 ## La planification
 
-- Quand : un lundi sur deux à 10h00
+- Quand : un lundi sur deux à 10h00 - (prochaine lundi 27/04)
 - Durée : 1h30 max.
 - Pourquoi : Pour embarquer deux semaines de production. S'accorder sur une compréhension commune des choses à faire. Se fixer un objectif, un cap pour les deux semaines à venir.
 
