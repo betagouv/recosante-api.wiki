@@ -5,8 +5,9 @@
 Prochaines invitations :
 - [quotidienne](#la-quotidienne) - demain 9h30 - 15'  
 - [affinage](#laffinage) - mercredi 22/04 - 10h - 1h30
-- [démo et revue](#la-démo-et-revue) - vendredi 24 - 14h 
-- [retrospective](#la-rétrospective) - vendredi 24 - 15h
+- [démo et revue](#la-démo-et-revue) - vendredi 24 - 15h - 1h
+- [retrospective](#la-rétrospective) - vendredi 24 - 16h - 1h30
+- [planification](#la-planification) - lundi 27/04 - 10h - 1h30
 
 ## Pourquoi ?
 
