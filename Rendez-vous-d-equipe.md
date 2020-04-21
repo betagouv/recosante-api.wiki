@@ -8,9 +8,10 @@ Lieu des rendez-vous : https://visio.betagouv.live/b/ann-gcg-hg9
 
 ## La quotidienne
 
-- Quand : à 9h30 tous les matins
+- Quand : à 9h30 du lundi au vendredi
 - Durée : 15' max.
 - Pourquoi : Pour pouvoir se synchroniser rapidement avec les autres, pour prendre connaissance du travail de chacun·e et pour partager les obstacles et demander/proposer de l'aide.
+- Où : https://visio.betagouv.live/b/ann-gcg-hg9
 
 ### Déroulé
 
@@ -40,9 +41,10 @@ Dans sa version "formelle", chaque personne partage :
 
 Chaque *item* du *backlog* n'est qu'une invitation à ce que l'on ai ensemble une conversation de compréhension. L'affinage propose un moment dédié pour ces échanges.
 
-- Quand : un mercredi sur deux à 10h00
+- Quand : un mercredi sur deux à 10h00 - (prochaine mercredi 22 avril)
 - Durée : 1h30 max.
 - Pourquoi : Pour faciliter la planification. Pour partager la priorisation du *backlog*. Pour échanger sur les nouveaux *items* et préciser les *items* qui seront bientôt embarqués.
+- Où : https://visio.betagouv.live/b/ann-gcg-hg9
 
 ### Déroulé
 
@@ -53,7 +55,7 @@ Chaque *item* du *backlog* n'est qu'une invitation à ce que l'on ai ensemble un
 
 ## La démo et revue
 
-- Quand : un vendredi sur deux à 14h00 en clôture de la période de deux semaines
+- Quand : un vendredi sur deux à 14h00 en clôture de la période de deux semaines - (prochaine vendredi 24 avril)
 - Durée : 1h max.
 - Pourquoi : Pour partager ce qui a été fait avec les *parties-prenantes*. Pour échanger ensemble et arbitrer les prochaines étapes.
 
@@ -70,7 +72,7 @@ L'équipe :
 
 ## La rétrospective
 
-- Quand : un vendredi sur deux à 15h00 en clôture de la démo et revue
+- Quand : un vendredi sur deux à 15h00 en clôture de la démo et revue - (prochaine vendredi 24 avril)
 - Durée : 1h30 max.
 - Pourquoi : L'équipe revisite ses pratiques, partage ses émotions et améliore son confort pour préserver son enthousiasme
 - notes : https://retromat.org
