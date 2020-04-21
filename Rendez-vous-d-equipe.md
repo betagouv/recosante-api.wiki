@@ -4,6 +4,8 @@ Pour s'accorder l'équipe a mis en place des invitations régulières.
   
 Rien d'obligatoire, ce sont des propositions pour favoriser les intéractions et apprendre à s'accorder ensemble. Ça commence à l'heure proposée, chacun·e est libre de venir et d'en repartir quand bon lui semble. 
 
+Lieu des rendez-vous : https://visio.betagouv.live/b/ann-gcg-hg9
+
 ## La quotidienne
 
 - Quand : à 9h30 tous les matins
