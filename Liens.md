@@ -19,6 +19,7 @@
 | Questions-réponses :pdf:  | http://social-sante.gouv.fr/IMG/pdf/qr_air_et_sante_20092016.pdf |
 | services régionaux et départementaux du MTES | https://www.ecologique-solidaire.gouv.fr/services-deconcentres-du-ministere |
 | vignette Crit'air | https://www.certificat-air.gouv.fr/ |
+| Prev'air | http://www2.prevair.org |
 
 |     |     |
 | --- | --- |
@@ -68,6 +69,18 @@
 | --- | --- |
 | RNSA contenu de l'air en pollens et en moisissures| https://www.pollens.fr |
 | MSS conseils | https://solidarites-sante.gouv.fr/sante-et-environnement/air-exterieur/pollens-et-allergies/article/allergies-aux-pollens-les-gestes-a-adopter |
+
+## Pollutions
+
+### Lilles
+
+|     |     |
+| --- | --- |
+| associations des 1700 victimes de Lilles | https://www.facebook.com/events/776955959335330 |
+| surveillance Atmo Lilles | https://www.atmo-hdf.fr/pres-de-chez-vous.html |
+| Plume labs Lilles | https://air.plumelabs.com/pollution-de-lair-a-lille-cA04 |
+| Article le Monde | https://www.lemonde.fr/planete/article/2019/01/11/lille-etouffe-sous-les-particules-fines_5407575_3244.html |
+| Article la Voix du Nord | https://www.lavoixdunord.fr/428158/article/2018-08-06/pollution-atmospherique-lille-est-elle-bout-de-souffle |
 
 ## Betagouv
 
