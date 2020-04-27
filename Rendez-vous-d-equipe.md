@@ -4,10 +4,10 @@
 
 Prochaines invitations :
 - [quotidienne](#la-quotidienne) - demain 9h30 - 15'  
-- [affinage](#laffinage) - mercredi 22/04 - 10h - 1h30
-- [démo et revue](#la-démo-et-revue) - vendredi 24 - 15h30 - 1h
-- [retrospective](#la-rétrospective) - vendredi 24 - 16h30 - 1h30
-- [planification](#la-planification) - lundi 27/04 - 10h - 1h30
+- [affinage](#laffinage) - mercredi 6/05 - 10h - 1h30
+- [démo et revue](#la-démo-et-revue) -  jeudi 7/05 - 15h30 - 1h
+- [retrospective](#la-rétrospective) -  jeudi 7/05 - 16h30 - 1h30
+- [planification](#la-planification) - lundi 11/05 - 10h - 1h30
 
 ## Pourquoi ?
 
@@ -36,7 +36,7 @@ Dans sa version "formelle", chaque personne partage :
 
 ## La planification
 
-- Quand : un lundi sur deux à 10h00 - (prochaine lundi 27/04)
+- Quand : un lundi sur deux à 10h00 - (prochaine lundi 7/05)
 - Durée : 1h30 max.
 - Pourquoi : Pour embarquer deux semaines de production. S'accorder sur une compréhension commune des choses à faire. Se fixer un objectif, un cap pour les deux semaines à venir.
 
@@ -54,7 +54,7 @@ Dans sa version "formelle", chaque personne partage :
 
 Chaque *item* du *backlog* n'est qu'une invitation à ce que l'on ai ensemble une conversation de compréhension. L'affinage propose un moment dédié pour ces échanges.
 
-- Quand : un mercredi sur deux à 10h00 - (prochaine mercredi 22 avril)
+- Quand : un mercredi sur deux à 10h00 - (prochaine mercredi 6 mai)
 - Durée : 1h30 max.
 - Pourquoi : Pour faciliter la planification. Pour partager la priorisation du *backlog*. Pour échanger sur les nouveaux *items* et préciser les *items* qui seront bientôt embarqués.
 - Où : https://visio.betagouv.live/b/ann-gcg-hg9
@@ -68,7 +68,7 @@ Chaque *item* du *backlog* n'est qu'une invitation à ce que l'on ai ensemble un
 
 ## La démo et revue
 
-- Quand : un vendredi sur deux à 14h00 en clôture de la période de deux semaines - (prochaine vendredi 24 avril)
+- Quand : un vendredi sur deux à 14h00 en clôture de la période de deux semaines - (prochaine jeudi 7 mai)
 - Durée : 1h max.
 - Pourquoi : Pour partager ce qui a été fait avec les *parties-prenantes*. Pour échanger ensemble et arbitrer les prochaines étapes.
 
@@ -85,7 +85,7 @@ L'équipe :
 
 ## La rétrospective
 
-- Quand : un vendredi sur deux à 15h00 en clôture de la démo et revue - (prochaine vendredi 24 avril)
+- Quand : un vendredi sur deux à 15h00 en clôture de la démo et revue - (prochaine jeudi 7 mai)
 - Durée : 1h30 max.
 - Pourquoi : L'équipe revisite ses pratiques, partage ses émotions et améliore son confort pour préserver son enthousiasme
 - notes : https://retromat.org
