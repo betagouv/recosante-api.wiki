@@ -20,3 +20,5 @@
 | **Martin Régener** | [Intrapreneur ecolab](https://ecolab.ademe.fr/) aide sur la  phase d'investigation |
 
 ## Parties prenantes
+
+![pp](https://user-images.githubusercontent.com/63069830/80461286-54f78100-8935-11ea-8d86-a93b2833cf42.jpg)
