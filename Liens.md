@@ -11,6 +11,7 @@
 | carte d'une université allemande réutilisateur RNSA | https://www.pollenwarndienst.at/aktuelle-belastung/belastungslandkarte.html |
 | air index | http://airindex.eea.europa.eu |
 | collecte data capteur individuel | https://luftdaten.info/fr/accueil/ |
+| carte du monde | https://waqi.info/#/c/47.747/5.497/6.1z |
 
 ### Gouvernement
 
@@ -37,7 +38,6 @@
 | Asso chargée par le MTES de surveiller la qualité de l'air | https://www.airparif.asso.fr |
 | appli itier'AIR airparif | https://www.airparif.asso.fr/actualite/detail/id/175 |
 | respire | https://www.respire-asso.org/ |
-| cartes des écoles | https://carte-des-ecoles.de-l-air-pour-nos-enfants.fr/ |
 
 ### Autres acteurs
 
@@ -66,6 +66,13 @@
 | --- | --- |
 | simulateur etatlab | https://prevair-demo.now.sh |
 | data-gouv | https://www.data.gouv.fr/fr/search/?q=qualit%C3%A9+de+l%27air |
+
+## Représentation
+
+|     |     |
+| --- | --- |
+| carte des vents | https://www.openwindmap.org/ |
+| cartes des écoles | https://carte-des-ecoles.de-l-air-pour-nos-enfants.fr/ |
 
 ## Pollens
 
