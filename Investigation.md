@@ -9,7 +9,6 @@ La majorité des données environnementales sont accessibles, cependant elles ne
 Présentation de la [phase d'investigation](https://github.com/betagouv/ecosante/files/4456906/Investigation.-.Ecosante.300119.pdf) de 9 semaines menée entre le 5 novembre 2019 au 30 janvier 2020.
 
 ## Retour d'expérience 
-Rédigé par Ishan Bhojwani 
 
 L'investigation Ecosanté a été l'occasion de tester une manière d'améliorer la manière dont nous lançons de nouveaux partenariats, notamment en testant une phase d'investigation de 9 semaines sur une commande ministérielle. Pour beta.gouv.fr, les objectifs de la phase d'investigation sont notamment : 
 - établir une relation de confiance avec le partenaire en passant le maximum de temps à lui expliquer l'approche et en jaugeant sa motivation à respecter le manifeste beta.gouv.fr et à accepter de transformer ses pratiques ;
