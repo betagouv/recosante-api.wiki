@@ -49,7 +49,7 @@ Après la présentation, les discussions ont porté sur les scénarios proposés
 - La pédagogie sur l'approche beta.gouv.fr
 - La collaboration régulière avec les équipes des directions générales et la transparence sur nos travaux
 - L'organisation d'un pré-comité pour rassurer avant la décision finale
-- L'implication de la communauté beta.gouv.fr dans son ensemble (UX, coachs, développeurs) pour nous aider dans le cadre de l'investigation, notamment parce que Madeline venait à Ségur et qu'il était facile de mobiliser les compétences de la DINUM dans ces conditions.
+- L'implication de la communauté beta.gouv.fr dans son ensemble (UX, coachs, développeurs) pour nous aider dans le cadre de l'investigation, notamment grâce à la présence de l'agent DGPR dans les locaux de l'incubateur 1 à 2 jours par semaine
 
 ### Pistes d'amélioration du process
 - Impliquer un agent public intrapreneur dès la phase d'investigation
