@@ -10,6 +10,7 @@
 | appli air matters | https://apps.apple.com/fr/app/air-matters/id477700080 |
 | carte d'une université allemande réutilisateur RNSA | https://www.pollenwarndienst.at/aktuelle-belastung/belastungslandkarte.html |
 | air index | http://airindex.eea.europa.eu |
+| collecte data capteur individuel | https://luftdaten.info/fr/accueil/ |
 
 ### Gouvernement
 
