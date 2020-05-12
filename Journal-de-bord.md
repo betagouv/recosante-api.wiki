@@ -1,5 +1,35 @@
+### 11 mai 2020
+- Contact auprès d'associations citoyennes.
+- Formation de la nouvelle membre de l'équipe. 
+
+### 7 mai 2020
+- Accueil d'une nouvelle personne dans l'équipe. 
+- Deuxième démo en présence des parties prenantes, retours sur les entretiens usagers.
+
+### 6 mai 2020
+Echange avec ATMO France et l'association Respire au sujet des données sur la qualité de l'air.
+
+### 5 mai 2020
+Création du [compte twitter](https://twitter.com/ecosanteDataFr) d'Ecosanté !
+
+### 29 avril 2020
+- Point budget avec l'équipe.
+- Entretien avec un potentiel réutilisateur de données. 
+- Réflexion sur la vision commune avec l'ensemble de l'équipe.
+
+### 28 avril 2020
+- Entretien avec un potentiel réutilisateur de données.
+- Création de l'alias ecosante@data.gouv.fr
+
+### 27 avril 2020
+Début de la deuxième phase d'entretiens usagers avec des parents d'enfants en bas âge, et des personnes vivant dans des zones polluées.
+
+### 24 avril 2020
+- Entretiens avec deux potentiels réutilisateurs de données.
+- Première démo 🎉
+
 ### 21 avril 2020
-- Déroulement des premiers entretiens utilisateurs
+- Déroulement des premiers entretiens utilisateurs auprès de coureurs et cyclistes.
 - Réunion avec la DGEC sur la qualité de l'air
 
 ### 17 avril 2020
