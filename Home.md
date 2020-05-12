@@ -6,6 +6,11 @@ Ce wiki documente le développement du service public numérique Ecosanté par b
 
 Le programme beta.gouv.fr vise à aider les administrations et établissements publics à construire des services simples et faciles à utiliser, en axant leurs efforts sur les besoins des utilisateurs. Pour en savoir plus sur la communauté et l'approche Startup d'Etat, c'est [ici](https://github.com/betagouv/beta.gouv.fr/wiki/Comment-pr%C3%A9senter-beta.gouv.fr) !
 
+### Pourquoi Ecosanté ?
+
+Le projet Écosanté est né en octobre 2019 dans le cadre de l’incubateur de services publics numériques betagouv avec le concours du Ministère des solidarités et de la santé et du Ministère de la transition écologique et solidaire. Il a pour objectif initial d’informer la population sur les impacts de l’environnement sur la santé, ce qui s’inscrit dans le cadre du Plan National Santé Environnement 4. Dans un premier temps, l’équipe Écosanté s’est intéressée au sujet de la qualité de l’air et aux données de pollution de l’air. 
+
+
 ### Sommaire
 
 ☁️ Pour en savoir plus sur [l'air](https://github.com/betagouv/ecosante/wiki/L'air-en-France), les différents [polluants](https://github.com/betagouv/ecosante/wiki/La-pollution-de-l'air), et les [indices de mesure](https://github.com/betagouv/ecosante/wiki/Les-indices-de-qualité-de-l'air) de la qualité de l'air. 
