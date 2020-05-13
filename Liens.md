@@ -27,6 +27,7 @@
 | --- | --- |
 | Qualité de l'air intérieur Grand-Est | https://www.grand-est.ars.sante.fr/qualite-de-lair-interieur-7 |
 | Qualité de l'air intérieur Pays de Loire | https://www.pays-de-la-loire.ars.sante.fr/qualite-de-lair-interieur-missions-de-lars |
+| Bourgogne - Franche-Comté | https://www.sante-environnement-bfc.fr/theme/qualite-de-lair-exterieur-et-sante/ |
 
 ### Associations
 
@@ -72,7 +73,7 @@
 | --- | --- |
 | composants capteurs | http://www.alphasense.com/index.php/air/products/ |
 | article capteur | https://www.respire-asso.org/le-capteur-de-particules-fines-pour-les-nuls/ |
-
+| capteur | https://sensor.community/en/ |
 
 ## Représentation
 
@@ -90,13 +91,13 @@
 
 ## Pollutions
 
-### Lilles
+### Lille
 
 |     |     |
 | --- | --- |
-| associations des 1700 victimes de Lilles | https://www.facebook.com/events/776955959335330 |
-| surveillance Atmo Lilles | https://www.atmo-hdf.fr/pres-de-chez-vous.html |
-| Plume labs Lilles | https://air.plumelabs.com/pollution-de-lair-a-lille-cA04 |
+| associations des 1700 victimes de Lille | https://www.facebook.com/events/776955959335330 |
+| surveillance Atmo Lille | https://www.atmo-hdf.fr/pres-de-chez-vous.html |
+| Plume labs Lille | https://air.plumelabs.com/pollution-de-lair-a-lille-cA04 |
 | Article le Monde | https://www.lemonde.fr/planete/article/2019/01/11/lille-etouffe-sous-les-particules-fines_5407575_3244.html |
 | Article la Voix du Nord | https://www.lavoixdunord.fr/428158/article/2018-08-06/pollution-atmospherique-lille-est-elle-bout-de-souffle |
 
