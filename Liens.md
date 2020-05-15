@@ -11,6 +11,9 @@
 | collecte data capteur individuel | https://luftdaten.info/fr/accueil/ |
 | carte du monde | https://waqi.info/#/c/47.747/5.497/6.1z |
 | producteur d'Espagne et Pays-Bas (de cartes) | https://www.lobelia.earth/ |
+| cours Harvard | https://online-learning.harvard.edu/course/health-effects-climate-change |
+| AirQ+ | http://www.euro.who.int/fr/health-topics/environment-and-health/air-quality/activities/airq-software-tool-for-health-risk-assessment-of-air-pollution |
+
 
 ### Gouvernement
 
@@ -28,6 +31,9 @@
 | Qualité de l'air intérieur Grand-Est | https://www.grand-est.ars.sante.fr/qualite-de-lair-interieur-7 |
 | Qualité de l'air intérieur Pays de Loire | https://www.pays-de-la-loire.ars.sante.fr/qualite-de-lair-interieur-missions-de-lars |
 | Bourgogne - Franche-Comté | https://www.sante-environnement-bfc.fr/theme/qualite-de-lair-exterieur-et-sante/ |
+| Le Programme de Surveillance Air et Santé | https://invs.maps.arcgis.com/apps/Cascade/index.html?appid=b73d056e42e343bea9ec26144625f71e |
+
+
 
 ### Associations
 
@@ -74,6 +80,7 @@
 | composants capteurs | http://www.alphasense.com/index.php/air/products/ |
 | article capteur | https://www.respire-asso.org/le-capteur-de-particules-fines-pour-les-nuls/ |
 | capteur | https://sensor.community/en/ |
+| capteur amotrack | https://leshorizons.net/atmotrack-mesure-qualite-air/ |
 
 ## Représentation
 
@@ -90,6 +97,13 @@
 | MSS conseils | https://solidarites-sante.gouv.fr/sante-et-environnement/air-exterieur/pollens-et-allergies/article/allergies-aux-pollens-les-gestes-a-adopter |
 
 ## Pollutions
+
+### Nantes
+
+|     |     |
+| --- | --- |
+| Nantes | http://www.airpl.org |
+
 
 ### Lille
 
