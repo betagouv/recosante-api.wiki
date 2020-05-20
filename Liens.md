@@ -33,8 +33,6 @@
 | Bourgogne - Franche-Comté | https://www.sante-environnement-bfc.fr/theme/qualite-de-lair-exterieur-et-sante/ |
 | Le Programme de Surveillance Air et Santé | https://invs.maps.arcgis.com/apps/Cascade/index.html?appid=b73d056e42e343bea9ec26144625f71e |
 
-
-
 ### Associations
 
 |     |     |
@@ -97,6 +95,15 @@
 | MSS conseils | https://solidarites-sante.gouv.fr/sante-et-environnement/air-exterieur/pollens-et-allergies/article/allergies-aux-pollens-les-gestes-a-adopter |
 
 ## Pollutions
+
+### Confinement
+
+|     |     |
+| --- | --- |
+| 30% de baisse | https://www.lemonde.fr/planete/article/2020/05/20/pourquoi-les-emissions-n-ont-baisse-que-de-30-en-france-pendant-le-confinement_6040243_3244.html |
+| impact |  https://www.ineris.fr/fr/ineris/actualites/impact-confinement-amelioration-qualite-air-bilan |
+| Plume impact | https://fr.blog.plumelabs.com/2020/05/13/la-pollution-de-lair-diminue-t-elle-suite-aux-mesures-de-confinement-contre-le-covid-19/ |
+| infractions | https://ec.europa.eu/commission/presscorner/detail/fr/inf_20_859 |
 
 ### Nantes
 
