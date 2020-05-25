@@ -5,8 +5,8 @@
 Prochaines invitations :
 - [quotidienne](#la-quotidienne) - demain 9h30 - 15'  
 - [affinage](#laffinage) - mercredi 03/06 - 10h - 1h00
-- [démo et revue](#la-démo-et-revue) - vendredi 05/06 - 15h00 - 1h
-- [retrospective](#la-rétrospective) - vendredi 05/06 - 16h30 - 1h30
+- [démo et revue](#la-démo-et-revue) - vendredi 05/06 - 14h00 - 1h
+- [retrospective](#la-rétrospective) - vendredi 05/06 - 15h30 - sans limite
 - [planification](#la-planification) - lundi 08/06 - 9h30 - 1h30
 
 ## Pourquoi ?
@@ -68,7 +68,7 @@ Chaque *item* du *backlog* n'est qu'une invitation à ce que l'on ai ensemble un
 
 ## La démo et revue
 
-- Quand : un vendredi sur deux à 15h00 en clôture de la période de deux semaines - (prochaine vendredi 5 juin)
+- Quand : un vendredi sur deux à 14h00 en clôture de la période de deux semaines - (prochaine vendredi 5 juin)
 - Durée : 1h max.
 - Pourquoi : Pour partager ce qui a été fait avec les *parties-prenantes*. Pour échanger ensemble et arbitrer les prochaines étapes.
 
@@ -85,8 +85,8 @@ L'équipe :
 
 ## La rétrospective
 
-- Quand : un vendredi sur deux à 16h30 en clôture de la démo et revue - (prochaine vendredi 5 juin)
-- Durée : 1h30 max.
+- Quand : un vendredi sur deux à 15h30 en clôture de la démo et revue - (prochaine vendredi 5 juin)
+- Durée : (sans limite) max.
 - Pourquoi : L'équipe revisite ses pratiques, partage ses émotions et améliore son confort pour préserver son enthousiasme
 - notes : https://retromat.org
 
