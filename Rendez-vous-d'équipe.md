@@ -4,10 +4,10 @@
 
 Prochaines invitations :
 - [quotidienne](#la-quotidienne) - demain 9h30 - 15'  
-- [affinage](#laffinage) - mercredi 20/05 - 10h - 1h00
-- [démo et revue](#la-démo-et-revue) -  mercredi 20/05 - 15h30 - 1h
-- [retrospective](#la-rétrospective) -  mercredi 20/05 - 16h30 - 1h30
-- [planification](#la-planification) - lundi 11/05 - 9h30 - 1h30
+- [affinage](#laffinage) - mercredi 03/06 - 10h - 1h00
+- [démo et revue](#la-démo-et-revue) - vendredi 05/06 - 15h30 - 1h
+- [retrospective](#la-rétrospective) - vendredi 05/06 - 16h30 - 1h30
+- [planification](#la-planification) - lundi 08/06 - 9h30 - 1h30
 
 ## Pourquoi ?
 
@@ -54,7 +54,7 @@ Dans sa version "formelle", chaque personne partage :
 
 Chaque *item* du *backlog* n'est qu'une invitation à ce que l'on ai ensemble une conversation de compréhension. L'affinage propose un moment dédié pour ces échanges.
 
-- Quand : un mercredi sur deux à 10h00 - (prochaine mercredi 20 mai)
+- Quand : un mercredi sur deux à 10h00 - (prochaine mercredi 3 juin)
 - Durée : 1h30 max.
 - Pourquoi : Pour faciliter la planification. Pour partager la priorisation du *backlog*. Pour échanger sur les nouveaux *items* et préciser les *items* qui seront bientôt embarqués.
 - Où : https://visio.betagouv.live/b/ann-gcg-hg9
@@ -68,7 +68,7 @@ Chaque *item* du *backlog* n'est qu'une invitation à ce que l'on ai ensemble un
 
 ## La démo et revue
 
-- Quand : un vendredi sur deux à 15h30 en clôture de la période de deux semaines - (prochaine mercredi 20 mai)
+- Quand : un vendredi sur deux à 15h00 en clôture de la période de deux semaines - (prochaine vendredi 5 juin)
 - Durée : 1h max.
 - Pourquoi : Pour partager ce qui a été fait avec les *parties-prenantes*. Pour échanger ensemble et arbitrer les prochaines étapes.
 
@@ -85,7 +85,7 @@ L'équipe :
 
 ## La rétrospective
 
-- Quand : un vendredi sur deux à 16h30 en clôture de la démo et revue - (prochaine mercredi 20 mai)
+- Quand : un vendredi sur deux à 16h30 en clôture de la démo et revue - (prochaine vendredi 5 juin)
 - Durée : 1h30 max.
 - Pourquoi : L'équipe revisite ses pratiques, partage ses émotions et améliore son confort pour préserver son enthousiasme
 - notes : https://retromat.org
