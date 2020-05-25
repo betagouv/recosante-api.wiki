@@ -5,7 +5,7 @@
 Prochaines invitations :
 - [quotidienne](#la-quotidienne) - demain 9h30 - 15'  
 - [affinage](#laffinage) - mercredi 03/06 - 10h - 1h00
-- [démo et revue](#la-démo-et-revue) - vendredi 05/06 - 15h30 - 1h
+- [démo et revue](#la-démo-et-revue) - vendredi 05/06 - 15h00 - 1h
 - [retrospective](#la-rétrospective) - vendredi 05/06 - 16h30 - 1h30
 - [planification](#la-planification) - lundi 08/06 - 9h30 - 1h30
 
