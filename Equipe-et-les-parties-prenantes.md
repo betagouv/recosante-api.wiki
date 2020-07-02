@@ -7,6 +7,7 @@
 | **Mauranne Lachaise** | Intrapreuneuse |
 | **Vincent Lara** | Développeur |
 | **Anne Poirot** | PO - Chargée de déploiement |
+| **Marine Purson** | Représentante du MTES |
 
 ## L'équipe étendue
 
