@@ -1,10 +1,18 @@
-## Les personnes les plus exposées en ce moment
+## Qu'est ce qu'un usager ? 
+
+Les usagers d'un service public numérique sont les personnes qui expriment un irritant auquel le service vient répondre. Comme nous l'avons expliqué [ici](https://github.com/betagouv/ecosante/wiki/Irritant), trouver un irritant fut compliqué pour l'équipe Ecosanté. 
+
+Trouver un irritant signifie de trouver des personnes qui expriment cet irritant : les usagers.
+
+## Premières réflexions
+
+Dans un premier temps, nous avons réfléchi à l'ensemble des personnes qui pourraient être concernées par la qualité de l'air et Ecosanté. 
+
+Nous avons construit la liste suivante : 
 
 * Joggeurs dans les grandes villes (communauté)
 * Personnes allant en vélo au travail
 * Réutilisateurs qui préconisent des trajets en vélo ou à pieds
-
-## Liste inspirante
 * allergiques aux pollens allergisants
 * coworker des grandes villes
 * les personnes qui prennent le métro tous les jours
@@ -24,3 +32,10 @@
 * les consommateurs d’eau du robinet
 * les citadins
 * usagers qui ne savent qu’ils sont malades
+
+Puis nous avons entamé une phase d'entretiens problèmes (Running Lean) avec ces potentiels utilisateurs. Nous avons interrogé trois catégories d'utilisateurs : 
+* Les joggers/cyclistes (la synthèse des entretiens [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-entretiens---cyclistes-joggers-dans-les-grandes-villes))
+* Les parents (la synthèse des entretiens ici)
+* Les personnes atteintes de pathologies respiratoires (la synthèse des entretiens [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-des-entretiens-avec-des-personnes-sensibles-vun%C3%A9rables))
+
+
