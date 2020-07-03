@@ -1,37 +1,21 @@
-## Premier jet 
-07/04/2020 à 14h
+## Qu'est ce qu'un irritant ? 
 
-### Pourquoi Ecosanté ? 
+Un irritant est le problème citoyen auquel répond un service public numérique développé au sein de betagouv. Lorsqu'une équipe construit un tel service, l'objectif est qu'il soit **utile** et **utilisé**. Pour cela, il s'agit avant tout de trouver à quel besoin ce service répond. Ce besoin doit être exprimé par l'usager lui-même. 
 
-**Irritant**
+Dans le cadre d'Ecosanté, l'irritant n'était pas évident à trouver. La qualité de l'air et son impact sanitaire est avant tout un problème de politique publique et de prévention. Les usagers expriment un intérêt pour le sujet, mais peu connaissent réellement les impacts de la mauvaise qualité de l'air sur leur santé. Ne connaissant pas les impacts, ils ne sont pas prêts à utiliser un service numérique au quotidien pour s'informer. 
 
-En tant que citoyen.ne je n'arrive pas à me protéger des impacts de la qualité de l'air sur ma santé.
+## L'irritant doit être exprimé par des usagers
 
-**Solutions**
-1. en tant que citoyen, je souhaite accéder à l'information
-    - informations que je connais ou que je souhaite avoir
-    - informations que je ne connais pas
-2. en tant que citoyen, je souhaite obtenir des clefs de compréhension de l'information
-3. en tant que citoyen, je souhaite avoir des recommandations d'actions face à ces informations
-    - pour me protéger
-    - pour réduire la pollution
+L'équipe Ecosanté a interrogé 3 catégories d'usagers : les cyclistes/joggers, les parents d'enfants, et les personnes sensibles et vulnérables. Dans ce contexte, l'équipe a rencontré des personnes adhérentes d'association de patients et de personnel soignant sur les sujet de pathologies respiratoires. C'est cette catégorie d'usager qui a exprimé le plus grand intérêt pour le sujet de la qualité de l'air et de ses impacts sanitaire. Ainsi, l'équipe Ecosanté a choisi de développer le service numérique avec pour cible première les personnes atteintes de pathologies respiratoire.
 
-### Pourquoi c'est à nous de le faire ? (unfair advantage)
+## L'irritant d'Ecosanté
 
-On travaille avec la puissance publique --> légitimité, confiance. 
+Les échanges avec cette catégorie de population, et notamment avec l'association Santé Respiratoire France, ont permis à l'équipe Ecosanté de trouver un irritant. Le problème qui est le plus revenu dans les discussions est celui de l'action. Les personnes ayant des pathologies respiratoires souhaitent être informées de la qualité de l'air autour de chez elles, mais elles souhaitent surtout avoir des recommandations d'actions. 
 
-### Comment Ecosanté ? 
+_Comment agir en cas de pic de pollution ? Quelles bonnes pratiques adopter pour améliorer l'air chez moi ? Comment réduire son impact individuel et moins polluer ? _
 
-**Plateforme Ecosanté**
+Suite à ces échanges, l'irritant d'Ecosanté a pu être formulé :
 
-User stories: 
-- en tant que producteurs de données...
-- en tant que réutilisateurs de données...
-
-**Assistant écosanté**
-
-User stories :
-- en tant que personne sensible ou proche de personne sensible... (impact quotidien et long terme)
-- en tant que personne non sensible... (impact long terme et sensibilisation)
+_En tant que personne directement affectée par la qualité de l'air, je ne sais pas comment adapter mon comportement pour me protéger des impacts de la qualité de l'air sur ma santé._
 
 
