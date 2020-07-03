@@ -25,6 +25,8 @@ Pour ce faire, nous avons fait le choix de suivre une méthode empirique. En eff
 
 🤔 Pour mieux comprendre nos réflexions sur les usagers et leur irritant. 
 
+💡 Pour suivre la construction de l'outil et la [solution](https://github.com/betagouv/ecosante/wiki/Solution) retenue.
+
 📖 Pour suivre notre travail au quotidien, consultez le [journal de bord](https://github.com/betagouv/ecosante/wiki/Journal-de-bord).
 
 #️⃣ Vous pouvez aussi nous retrouver sur [Twitter](https://twitter.com/ecosanteDataFr) !
