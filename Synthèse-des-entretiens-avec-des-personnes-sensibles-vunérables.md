@@ -1,5 +1,3 @@
-# Synthèse personnes sensibles/vulnérables
-
 ## Définition 
 Les personnes que nous avons rencontrées sont des personnes sensibles à la qualité de l'air : elles sont atteintes de pathologies respiratoires (asthme, BPCO, allergies). Dans la majorité des cas, leurs symptomes apparaîssent ou sont aggravés par la mauvaise qualité de l'air (pollution, pollen, humidité, chaleur, pesticides, micro-particules...).
 
