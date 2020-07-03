@@ -1,3 +1,17 @@
+## Note méthodologique
+
+Ces entretiens ont été menés comme des entretiens problèmes (Running Lean)
+Ils ont eu pour objectif de nous permettre de mieux comprendre la relation de citoyen.ne.s aux impacts de la qualité de l'air sur leur santé
+
+Les questions ont été posées aux individus sur leur ressenti et leur vécu.
+
+[Dépot (privé) avec les sources des interviews](https://github.com/betagouv/ecosante-notes)
+
+Nous avons mené des entretiens avec 11 personnes habitant dans des grandes villes en France métropolitaine (moitié Paris, moitié autres grandes villes) début mai 2020.
+
+Les 11 personnes étaient des personnes de la communauté betagouv, ainsi que de adhérents de l'association Santé Respiratoire France. 
+Ces résultats ne sont pas [significatifs statistiquement](https://fr.wikipedia.org/wiki/Signification_statistique) pour représenter la population française dans son ensemble, ou même les personnes sensibles et vulnérables. 
+
 ## Définition 
 Les personnes que nous avons rencontrées sont des personnes sensibles à la qualité de l'air : elles sont atteintes de pathologies respiratoires (asthme, BPCO, allergies). Dans la majorité des cas, leurs symptomes apparaîssent ou sont aggravés par la mauvaise qualité de l'air (pollution, pollen, humidité, chaleur, pesticides, micro-particules...).
 
@@ -18,7 +32,6 @@ Le sujet des impacts de la pollution de l'air sur la santé devient vite anxogi�
 
 Certaines personnes interrogées ont également précisé le besoin d'accéder à des données fiables, sur un canal unique et officiel ; les données générées en fonction de l'outil utilisé peuvent parfois être incohérentes voire contradictoires. 
 
-
-## Conclusion : 
+## Conclusion
 De part leur pathologie, les personnes vulnérables et sensibles se sentent directement concernées par le sujet. Beaucoup d'entre elles se sont investies au sein d'associations de patients ou militantes pour agir sur leur qualité de vie.
 De manière générale, toutes les personnes vivant avec une pathologie respiratoire interrogées par l'équipe Ecosanté considèrent qu'il y a un manque d'information sur la qualité de l'air généralisée et présente au quotidien (espace public, médias, etc.).
