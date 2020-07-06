@@ -23,7 +23,7 @@ Pour ce faire, nous avons fait le choix de suivre une méthode empirique : l’�
 
 🔎 Pour consulter les résultats de la [phase d'investigation](https://github.com/betagouv/ecosante/wiki/Investigation).
 
-🤔 Pour mieux comprendre nos réflexions sur les usagers et leur [irritant](https://github.com/betagouv/ecosante/wiki/Irritant). 
+🤔 Pour mieux comprendre nos réflexions sur les [usagers](https://github.com/betagouv/ecosante/wiki/Usagers) et leur [irritant](https://github.com/betagouv/ecosante/wiki/Irritant). 
 
 💡 Pour suivre la construction de l'outil et la [solution](https://github.com/betagouv/ecosante/wiki/Solution) retenue.
 
