@@ -33,9 +33,11 @@ Nous avons construit la liste suivante :
 * les citadins
 * usagers qui ne savent qu’ils sont malades
 
-Puis nous avons entamé une phase d'entretiens problèmes (Running Lean) avec ces potentiels utilisateurs. Nous avons interrogé trois catégories d'utilisateurs : 
+## Entretiens usagers
+
+Nous avons réalisé une phase d'entretiens problèmes (Running Lean) avec trois catégories d'utilisateurs :
 * Les joggers/cyclistes (la synthèse des entretiens [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-entretiens---cyclistes-joggers-dans-les-grandes-villes))
-* Les parents (la synthèse des entretiens ici)
+* Les parents (la synthèse des entretiens [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-entretiens-parents))
 * Les personnes atteintes de pathologies respiratoires (la synthèse des entretiens [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-des-entretiens-avec-des-personnes-sensibles-vun%C3%A9rables))
 
 
