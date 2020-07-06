@@ -1,3 +1,30 @@
+### 6 juillet 2020
+- 7ème sprint dont l'objectif principal est de consolider le catalogue des recommandations
+- Consolidation des conditions de sélection des recommandations
+
+### Semaine du 22 juin
+- 6ème sprint : Ecosanté recentre son travail sur un recensement de recommandations précisant les recommandations réglementaires en se reposant sur des messages diffusés par des instances publiques (Santé publique France, ATMO, des ASQAA, etc.).
+- Entretiens avec le LCSQA, la Direction générale de l'Energie et du Climat (MTES)
+- Test du catalogue de recommandations auprès d'utilisateurs
+- Construction d'un questionnaire soumis aux futurs testeurs de la solution Ecosanté
+- Début d'envoi d'un mailing à quelques utilisateurs pour obtenir des premiers retours utilisateurs en temps réel
+
+### 15 juin 2020 
+- L'équipe fait tester la solution auprès de personnes vivant avec une pathologie respiratoire
+
+### Semaine du 8 juin 2020
+- Clôture de la période d'investigation : nous construisons et consolidons des maquettes
+- Entretien avec Santé Publique France
+
+### Semaine du 1er juin 
+- Choix d'un problème et d'une solution : l'Assistant Ecosanté
+- Sélection d'utilisateurs testeurs
+- Entretien avec la Fondation du souffle
+
+### Semaine du 25 mai 2020
+- Entretiens avec des président.es et.ou membres d'associations spécialisées dans les pathologies respiratoire (Respire, Asthme&allergies, ASEF, ATMO)
+- Consolidation des connaissances de l'équipe sur la cartographie des acteurs de la qualité de l'air en France
+
 ### 11 mai 2020
 - Contact auprès d'associations citoyennes.
 - Formation de la nouvelle membre de l'équipe. 
@@ -10,7 +37,7 @@
 Echange avec ATMO France et l'association Respire au sujet des données sur la qualité de l'air.
 
 ### 5 mai 2020
-Création du [compte twitter](https://twitter.com/ecosanteDataFr) d'Ecosanté !
+Création du [compte twitter](https://twitter.com/ecosanteDataFr) d'Ecosanté
 
 ### 29 avril 2020
 - Point budget avec l'équipe.
