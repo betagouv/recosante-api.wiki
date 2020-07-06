@@ -13,7 +13,9 @@ L'équipe Ecosanté a interrogé 3 catégories d'usagers : les cyclistes/joggers
 Les échanges avec cette catégorie de population et notamment avec l'association Santé Respiratoire France ont permis à l'équipe Ecosanté de trouver un irritant. Le problème qui est le plus revenu lors des entretiens est celui de l'action. Les personnes ayant des pathologies respiratoires souhaitent être informées de la qualité de l'air autour de chez elles, mais elles souhaitent surtout avoir des recommandations d'actions ou des "bonnes pratiques". Les questions qui revenaient le plus souvent lors des entretiens sont les suivantes :
 
 *Comment agir en cas de pic de pollution ?*
+
 *Quelles bonnes pratiques adopter pour améliorer l'air chez moi ?*
+
 *Comment réduire son impact individuel et moins polluer ?*
 
 Suite à ces échanges, l'irritant d'Ecosanté a pu être formulé :
