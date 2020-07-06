@@ -42,5 +42,5 @@ Nous avons réalisé une phase d'entretiens problèmes (Running Lean) avec trois
 
 ## Notre public cible
 
-Nous avons décidé de privilégier la cible des personnes vivant avec une pathologie respiratoire et nous l'expliquons [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-des-entretiens-avec-des-personnes-sensibles-et-vuln%C3%A9rables).
+Nous avons décidé de privilégier la cible des personnes vivant avec une pathologie respiratoire et nous expliquons pourquoi [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-des-entretiens-avec-des-personnes-sensibles-et-vuln%C3%A9rables).
 
