@@ -6,7 +6,7 @@ Trouver un irritant signifie de trouver des personnes qui expriment cet irritant
 
 ## Premières réflexions
 
-Dans un premier temps, nous avons réfléchi à l'ensemble des personnes qui pourraient être concernées par la qualité de l'air et Ecosanté. 
+Dans un premier temps, nous avons réfléchi à des catégories de personnes qui pourraient être concernées par la qualité de l'air et un service numérique Ecosanté. 
 
 Nous avons construit la liste suivante : 
 
@@ -31,7 +31,7 @@ Nous avons construit la liste suivante :
 * proches de personnes sensibles/vulnérables
 * les consommateurs d’eau du robinet
 * les citadins
-* usagers qui ne savent qu’ils sont malades
+* usagers qui ne savent pas qu’ils sont atteints d'une pathologie
 
 ## Entretiens usagers
 
@@ -40,4 +40,7 @@ Nous avons réalisé une phase d'entretiens problèmes (Running Lean) avec trois
 * Les parents (la synthèse des entretiens [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-entretiens-parents))
 * Les personnes atteintes de pathologies respiratoires (la synthèse des entretiens [ici](https://github.com/betagouv/ecosante/wiki/Synth%C3%A8se-des-entretiens-avec-des-personnes-sensibles-vun%C3%A9rables))
 
+## Notre public cible
+
+Nous avons décidé de privilégier la cible des personnes vivant avec une pathologie respiratoire et nous l'expliquons [ici]().
 
