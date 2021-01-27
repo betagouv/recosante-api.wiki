@@ -18,7 +18,7 @@
 | **Vincent Agnano** | Développeur |
 | **Ishan Bohjwani** | Coach betagouv |
 | **Madeline Carsique** | Responsable de la phase d'investigation |
-| **Martin Régener** | [Intrapreneur ecolab](https://ecolab.ademe.fr/) aide sur la  phase d'investigation |
+| **Martin Régner** | [Intrapreneur ecolab](https://ecolab.ademe.fr/) aide sur la  phase d'investigation |
 
 ## Parties prenantes
 
