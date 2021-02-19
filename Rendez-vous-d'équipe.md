@@ -1,14 +1,5 @@
 # Les rendez-vous d'équipe
 
-## Les prochaines invitations
-
-Prochaines invitations :
-- [quotidienne](#la-quotidienne) - demain 9h30 - 15'  
-- [affinage](#laffinage) - mercredi 03/06 - 10h - 1h00
-- [démo et revue](#la-démo-et-revue) - vendredi 05/06 - 14h00 - 1h
-- [retrospective](#la-rétrospective) - vendredi 05/06 - 15h30 - sans limite
-- [planification](#la-planification) - lundi 08/06 - 9h30 - 1h30
-
 ## Pourquoi ?
 
 Pour s'accorder l'équipe a mis en place des invitations régulières.  
